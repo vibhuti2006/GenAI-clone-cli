@@ -1,0 +1,8 @@
+node_modules/
+.env
+.DS_Store
+*.log
+npm-debug.log*
+
+# Generated output (uncomment if you don't want the cloned site committed)
+# scaler_clone/
